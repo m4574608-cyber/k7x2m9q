@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>…</title>
+<style>
+body{background:#05070a;color:#9fb3c8;font-family:ui-monospace,Menlo,Consolas,monospace;margin:0;padding:24px;max-width:760px;margin:auto;line-height:1.5}
+h1{color:#e6edf3;letter-spacing:.2em;font-size:20px} pre{white-space:pre-wrap;background:#0b1118;padding:14px;border-left:3px solid #1f6feb}
+img{max-width:100%;filter:sepia(.3) brightness(.9)} input{background:#0b1118;color:#e6edf3;border:1px solid #30475e;padding:10px;width:70%;font:inherit}
+button{background:#1f6feb;color:#fff;border:0;padding:10px 16px;font:inherit;cursor:pointer} #out{margin-top:18px;color:#7ee787;white-space:pre-wrap}
+.dim{color:#55687a;font-size:13px}
+</style></head><body>
+<h1>СТАНЦИЯ СЕВЕР · ПРИЁМНИК</h1>
+<p>Сигнал дошёл. Но ключ не целый: он разбит на пять частей. Части лежат там, где смотрят не все.<br>
+Порядок частей — как стоят операторы в рубках.</p>
+<p class="dim">Подсказка для тех, кто идёт по следу: часть лежит в тёмном кадре, часть звучит, часть в самом доме, часть в карте, и последняя — число.</p>
+<h2>ЖУРНАЛ ОСТРОВИТЯН</h2>
+<pre>ОСТРОВ. Рыцари всегда говорят правду, лжецы всегда лгут. Пять жителей: A, B, C, D, E.
+A говорит: «Если E — рыцарь, то C — лжец.»
+B говорит: «Среди нас не меньше 2 рыцарей.»
+C говорит: «D — рыцарь.»
+D говорит: «A — рыцарь.»
+E говорит: «A — лжец.»
+Кто есть кто? Запиши рыцаря как 1, лжеца как 0 (A, B, C, D, E по порядку) и прочти число в двоичной системе.</pre>
+<p class="dim">Двоичное число из этого журнала — сдвиг для одной из частей.</p>
+<img src="cover.png" alt="карта">
+<h2>ВВЕДИ КЛЮЧ</h2>
+<input id="k" placeholder="ключ целиком, без пробелов" autocomplete="off"> <button onclick="go()">ПЕРЕДАТЬ</button>
+<div id="out"></div>
+<!-- ЧАСТЬ 3 (со сдвигом): qV1u -->
+<script>
+const A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
+const BLOB="frDK7AgTbF8QuBsa1IRUEC4rrhTXcmFSsE8KgXCbvZENXoPI3tJ0NO8JaK8opV9bDEnFkJ9lEfS53AbKqs7F5OBetUAG65ahozbzpQBOal3_FGznEC4uribXlGFuAH_0sAFhoShcKqxFsUcIkWSJHBuCpTIL7G-0qXaoyU4RLC-HxSDF5-BRBJ3wACSg04cTkl8xuDsa_IR1EC4GriLXlmFxsFUKnSQTva8NVDOvLbeGIF4Ip682pVhbDE7Fjp9XESBqly62FH6n-cefmJ3rACP-JWETeF8VuBsa1IRUHX5ceEWJqkuGYHDFsNVidM7x9DOzLbKH5w3tuV9IjXTrDErGY-6n_E4XLC6uxFPF4OBSBJ3jACWhpDfFpDRNoV3HFGPZGC4KrvjXkmJ7sFgKkCMMvnsMkTOnLoDWNO8IoK8ppVAL9G-zqkCn9k4T3A4axDrF4e9MtHYHsUdS7BwUVFA-uQAa9oRpEC8arvXYWGFtsSYKmCMJDc7dpAvH7SrwbpWsXE7rDsNqswZsBygMs-HCbrMoWw1rVHQ_VzGbmNPa7_kTkV81uDoa9IR2wAZckq4nCsjgDcAKhyMBvnANVjSDfdJyNO4Jaq8tpiUL9G-lqXmn_04LLC-7xFzF3e9EtU4G5kZI7OhjpQFOd13AFUWJqy8Xriknqk-Fn3_ysNRhnc75pBvI6C_";
+function dec(c,k){let o="";for(let i=0;i<c.length;i++){o+=A[(A.indexOf(c[i])-A.indexOf(k[i%k.length])+64)%64];}return o;}
+function fromB64u(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";const b=atob(s);return new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)));}
+function show(t){const out=document.getElementById("out");out.textContent="";t.split(/(https?:\/\/\S+)/).forEach(p=>{if(/^https?:\/\//.test(p)){const a=document.createElement("a");a.href=p;a.textContent=p;a.style.color="#58a6ff";out.appendChild(a);}else out.appendChild(document.createTextNode(p));});}
+function go(){
+  const k=document.getElementById("k").value.trim(), out=document.getElementById("out");
+  let ok=k.length>0;for(const ch of k){if(A.indexOf(ch)<0)ok=false;}
+  if(ok){try{const t=fromB64u(dec(BLOB,k));if(t.startsWith("OK:")){show(t.slice(3));return;}}catch(e){}}
+  out.style.color="#f85149";out.textContent="СИГНАЛА НЕТ. Только шум.";
+}
+</script></body></html>
