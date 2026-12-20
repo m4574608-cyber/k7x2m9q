@@ -30,14 +30,36 @@ E говорит: «A — лжец.»
 <!-- Что закрыто от роботов, открыто для тебя. -->
 <script>
 const A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
-const BLOB="frDK7AgTbF8QuBsa1IRUEC4rrhTXcmFSsE8KgXCbvZENXoPI3tJ0NO8JaK8opV9bDEnFkJ9lEfS53AbKqs7F5OBetUAG65ahozbzpQBOal3_FGznEC4uribXlGFuAH_0sAFhoShcKqxFsUcIkWSJHBuCpTIL7G-0qXaoyU4RLC-HxSDF5-BRBJ3wACSg04cTkl8xuDsa_IR1EC4GriLXlmFxsFUKnSQTva8NVDOvLbeGIF4Ip682pVhbDE7Fjp9XESBqly62FH6n-cefmJ3rACP-JWETeF8VuBsa1IRUHX5ceEWJqkuGYHDFsNVidM7x9DOzLbKH5w3tuV9IjXTrDErGY-6n_E4XLC6uxFPF4OBSBJ3jACWhpDfFpDRNoV3HFGPZGC4KrvjXkmJ7sFgKkCMMvnsMkTOnLoDWNO8IoK8ppVAL9G-zqkCn9k4T3A4axDrF4e9MtHYHsUdS7BwUVFA-uQAa9oRpEC8arvXYWGFtsSYKmCMJDc7dpAvH7SrwbpWsXE7rDsNqswZsBygMs-HCbrMoWw1rVHQ_VzGbmNPa7_kTkV81uDoa9IR2wAZckq4nCsjgDcAKhyMBvnANVjSDfdJyNO4Jaq8tpiUL9G-lqXmn_04LLC-7xFzF3e9EtU4G5kZI7OhjpQFOd13AFUWJqy8Xriknqk-Fn3_ysNRhnc75pBvI6C_";
+const BLOB="frDK7_YTcl8euBka2YRNw-tcdkSg-mFWsDsKfiMqGvkMbjOyLoCH614Ip682pVkL-mC9ql-n-5m53AvKsc7F3e9BtHMHsEdcPDb4pQhOeK4a-4RpwAhdXkWSqxOFk81Es-Bhnc7zpBHHD9JuhQ31uI9JVcUL7b_GW55VESm53A3Ksn-1-p6fmJ3wACr8PDb19F83uD4a_oR3wAmsrvbYYLGFnX_qsNOxvawMhDS8LbCGGQ3wuImm9XTcDErFkZ9ZEStpyXoaxFrF3u9KtHgG6EZM7B5jpDBOa13EFGaJoC4IriwB45uXYDNas_GxvaEMkjOuLbSH5Q3ouVhIhXXJDRDGZOn3EShpyi6txFLF2T-gZp7BUEZK7OcTjFAEuDYbzIVFEC4-_kSGqxSGYXD8sAFib8__AW3Z3ZXWNNxYuIJIk3X7DR0VqXun8J5pvi6vxS7Gse9HtHsG5JHw7B5jpD1NmV3IZIR1wAtckpTYW2J3sSMLZyMBvnBq3kW38SKGE14JaaA6piUL8W-wqXin8Jm53NXLdn6zSeBQtHoG7kdS7OcTjFA_CF7MFTeJpC48CZTXiWFpsFRasNhhq873pBHHEdJzNOtm8rE4aMUL17_FlJ5VEf9pxy6vxFLF5u9EtHJwUEdR7BETkl84uQoa_oR3EC8TriTYW2J3sFUKmHNhns_HpB7HGyKH514Ioq8zpiMMw2-lBsfhERZppC6exE4vM1I1FvSKkqoYcKe3NMXNU8ChuQMJTs7OI8pfLAHsTeW0N6mFTjOgB9QrwEQGs3mSHjb5MBeqpANpGfYOsuD8csJxOgp4mXsXXhe9Z9ckSJuMRvXGWM5Bii49RJ_gNsZvCgojE9dtN6HjV2aCB7cns00bxn--GQfgNg-dl-YrITfHc9zehKNDTdBlcoMiMx6Yg8UCZNyGBtT0SbWirigtMaT7J-5RNPIIEgRvUZyBWi6NC7NHp2gfqGWsXhzoB9qAqfgiCg_Qh77KVsRvXB9Xb0HAWjejZtwyYtyFSfHGMP6blecKHMLcR7d6KAsOFNC9SpWCT1qLCJVerzIf1K9pMULsBcGMfNpPRjMpdbbiYJtwbgx-n4TGESWnhKsBjaK7NsffPOuWeAcSVM_zKedMHAkaEOy-DKeIWECsC7RWj0Dr0XmZH0WrNf2nbgFAResCqNXJbsV_W9Nee3UBVA5vpLoplKGlLP_JM8VAmBACRoPXJrE6EcIkF-SBV7_TNzyBGrhv0FwY0YdwYjPpCdygkMR4PPMpor7HfbpzVxRaonE0RgqwcLwcc7aKRs3eOOh-utEnV43EH9xKGMMZMwGvQZiIVGiOLNVw1U4XzFqyMByvQ_hypdVKRQQ2j-LreoBjVxZDbY7HTf2hp689hZmYIMXQMtOUnRk-V47hJ6hZQPwNNgSOTruDNEeiSqBHpFcHqoNxUSjoSPO9pOl_RPQYmNvsQJJmKwF8nIjGOiZteNEFjdCwPO2zFOW6muwrK8ffP99PRwTqOeFqEJyKXzGxCNpDtUkGqHlsTkfKRx6zktNtETQ_qqbugpZdLPBhcY8jTgindasjT6muQrHnTdF-kyUIZbmEP8lLPvogMvWdRJTaTDd0Lcxey3nnlpaMSzSoQQe-iN0tSRgrpLPIVsBKKdF8nkEiPhKodbo7d8GpPPDuPvKpvBguX431JuZzMwLlMdGHNajGVRuQKcVZ0FE-mpSKMR3bK9ihosUiPwQakX";
 function dec(c,k){let o="";for(let i=0;i<c.length;i++){o+=A[(A.indexOf(c[i])-A.indexOf(k[i%k.length])+64)%64];}return o;}
 function fromB64u(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";const b=atob(s);return new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)));}
 function show(t){const out=document.getElementById("out");out.textContent="";t.split(/(https?:\/\/\S+)/).forEach(p=>{if(/^https?:\/\//.test(p)){const a=document.createElement("a");a.href=p;a.textContent=p;a.style.color="#58a6ff";out.appendChild(a);}else out.appendChild(document.createTextNode(p));});}
 function go(){
   const k=document.getElementById("k").value.trim(), out=document.getElementById("out");
   let ok=k.length>0;for(const ch of k){if(A.indexOf(ch)<0)ok=false;}
-  if(ok){try{const t=fromB64u(dec(BLOB,k));if(t.startsWith("OK:")){show(t.slice(3));return;}}catch(e){}}
+  if(ok){try{const t=fromB64u(dec(BLOB,k));if(t.startsWith("OK:")){const b=t.slice(3);show(b);stage2(b);return;}}catch(e){}}
   out.style.color="#f85149";out.textContent="СИГНАЛА НЕТ. Только шум.";
+}
+
+function stage2(b){
+  const m=b.match(/ШИФР:\s*(\S+)/); if(!m)return; const c=m[1];
+  const old=document.getElementById("s2"); if(old)old.remove();
+  const d=document.createElement("div"); d.id="s2"; d.style.marginTop="14px";
+  d.innerHTML='<input id="k2" placeholder="ответ" autocomplete="off"> <button id="b2">ОТКРЫТЬ</button><div id="out2" style="margin-top:8px"></div>';
+  document.getElementById("out").insertAdjacentElement("afterend",d);
+  document.getElementById("b2").onclick=()=>go2(c);
+  const pre=document.getElementById("out"); pre.style.wordBreak="break-all";
+}
+async function go2(c){
+  const o=document.getElementById("out2"), pw=document.getElementById("k2").value.toLowerCase().replace(/[^a-z0-9]/g,"");
+  o.style.color="#9fb3c8"; o.textContent="…";
+  try{
+    if(!window.crypto||!crypto.subtle)throw new Error("nocrypto");
+    const raw=Uint8Array.from(atob(c.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-c.length%4)%4)),x=>x.charCodeAt(0));
+    const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+    const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:raw.slice(0,16),iterations:300000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+    const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(16,28)},key,raw.slice(28));
+    show(new TextDecoder().decode(pt)); document.getElementById("s2").remove();
+  }catch(e){o.style.color="#f85149";o.textContent="Дверь молчит.";}
 }
 </script></body></html>
