@@ -1,0 +1,73 @@
+ ............    ...  ..         .........SAME.._ORDE....... .                            .
+    .........   ....            ... .....R_AS.  ..._T....                                 ..
+     . ...    ....             ......  ......      .....
+    ..  ..   ...                .                   .....     ..                      .
+  ........  ....                . .... ..   .       .....         .                  ..  ..  ...
+       ..   .....              ......   .H.E_MAP.  .  .  . .                      .....      ..
+            ...                          _ KEY._NO_.       ..                       .
+            .                            ..SPACES._  C           .
+                     .. ....          . .A.SE_MATTE..R.                 ......
+                  ....... ...         . ..S..._SAME_.O. R.                 ...                     .
+...               ............             . .DER_.. .              .
+.  .AS...       ...............  .         _  TH.  .                                    .
+  ......      .............    ...   E        _M.  A                             .   .  ..
+   . ..      ..............    ...   .  .P.. ._K.  .   .   .E                         . .   .
+         . ................    ...   .  Y....._NO      _    S                         .
+        .....  . ..........             ..PAC ES._C.A  S    E
+     .._MAT   .... ........              .TER.S._SAME_OR    D                  .             .
+    .ER_AS.  ..... .........              _THE_MAP _K  E                      .           .  .. . ..
+  ..Y.....              ....             ..._NO_S.  P.   AC                          .         .....
+            .             .         ES._  CASE........  _MAT                       . .    ..     ..
+                                   TERS. _SAME_.O..R.DER_AS_                     . .   .
+     ..     ......  ...            THE_MAP_KEY...  _NO_ .SPA             ..
+    ...     ..CES....... ...       _CASE_MATTERS._SA. ..  .            ....
+       ......ME_OR... .   .            DER_  .AS_  .   T                 .  .
+         .   ....  .                    HE_  .M...   AP_            .    .   .                    .
+                                        KEY  ._NO..   _S                                         .
+                      .                 P .A CES._  .. CA                                 ....
+                      .                SE    _MAT.   T .E                        ........
+                       .               R    ..S...      _                ...    .........     .
+S                      ..         .    AME   _ORDE     R._         . ........    ....
+A                                 S    _TH   .E_MA. P   _K           .........             .
+E.             ..                 Y   ._N.O. _SPA.  CES._C      .. .....                  ...
+A.                                S   E_MA T .TERS.....  _S          ...                          ..
+.AM.           .                  E   _ORDE R._A.S   .  . _
+.TH            .                  E   _.MAP ._.K E  Y   . _                    ..
+N    .           ......   .       O  _SPA C  ES._C       ASE_                .  ....
+MATT.      .    ........   ...    E..RS.  ._.SAME_        OR                  ......               .
+DE               ........            R_     AS_T.HE       _M.                    ..               .A
+P_           .        ...            K.      .EY._N      O_SP                   ..               ..A
+CES._.      ...                     .C.     .ASE_M       A.TT                  ...                .
+ .                                  E   .R.  S._SA   ME_O. .R.                  ...
+DE                                  R_A   S ._TH E     ._   MA                                    .P
+_KE.                                Y     . .._NO_S          P                                   ...
+                                   A  C     ES._CAS.      .. E_                                  .M.
+AT                  .T             ERS.      ._S. A       .ME._                                  ...
+ORDE.               R_             AS_T    .HE_MAP_.KE      Y._                                  .NO
+._. S              PAC            ES  ._CA .....  S E_MATT. .ERS               ..                .._
+                   SAM.           E_ORD.ER. ._A.S_THE.. _MAP_.KE               ..           .     .Y
+._N               .O_SP.          A   .  C  .ES._CAS.. .E.     _               .M.          .     .A
+T..   T.          ERS._.         ..   . .   .SAM  E       _  . OR              .DE..        ..     .
+R..   _          .AS_TH.         E.  _M.   A.P_K. E    Y   ..  _N              .O_..        ..    .S
+PACES._  .       ...CA.         .S..E_.    .MATTE R  .S     ._  S.           .AME_O..       ..    ..
+         .      .RDER..          . ._.      AS._. T. .H      .E. _            ..MA..         ..   .P
+_K              .......          .EY        ..._N O_ S         P..   ..       ........      ...   ..
+ .AC.           ..           ..ES.           .._C.AS            E_M           .....          ...
+A.....                           .    .      ...   .             TT           ........       ...
+ER.                         .S.                                .. ..            ....              ..
+                  _..SAME_OR DER_AS_THE_MA                     P. ..           ....              .
+           .._KEY._  NO   _  SPACES._CASE_MATTERS._SAME_.        ..O                            ....
+..  .RDER_AS.   _   .TH      E._MA.P.. .. ..._K..EY._NO_SPAC       ES                             ..
+..   ..        ._.CAS      .   E_MA..  ........    .TTERS._S       AM            .
+.    ..     .E_ORDER.          _A....... .S_T.      HE_MA.P         ..          _
+  .KEY.      _NO_SPA           .  ... .. .....      CES.. .       . ._   . ...  CAS...E._....   .
+  .M.        ATTERS.            _SA..    .ME_.      O.R.   D.   ER.  _          A.    S   .._..TH..E
+  .         _MAP_KEY .   .     ..._....  .....      N.O_   .SPACES._CASE.       _M    .     .   A .
+. T      .  ..     ..   T. .    .ERS..   ..._.      S.AM  ..E_O....RDER_        AS     .        _
+..T  .HE_M.A.  .       P_KEY .  ._N..O.  _SPACE.    ...S.._CASE_MATTERS.  _S.    A   ..M .   .  ...
+ E   _ORDER_A..S_.TH.E_MAP_KEY  ......._...NO_SPA .CES._CASE_MATTERS._SAM.E_O.   R.  . D .   E   ...
+.. R ..  ._A  .. S_THE_ .MAP_    .     K  EY    ..._N.        O_..SPACES._CASE_MATT....E. .  . ..R.S
+._SAME_ORDER       _    AS_.T         HE  ._     .MAP _.             . .  KEY._NO_SPACES._C    .ASE_
+  ..MATTERS._.          .SA          ME_ORDER_       .AS_THE                                _.  .
+           .MA        P_KEY._NO_.    .SPACES._CASE_M  ATT                               .    ..ERS
+.                .             ._SA                       .  .     .                   M.E_   ORDER.
