@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>…</title>
+<style>
+html,body{margin:0;background:#04060a;color:#9fb3c8;font-family:ui-monospace,Menlo,Consolas,monospace}
+#w{max-width:520px;margin:auto;padding:28px 16px}
+h1{color:#e6edf3;letter-spacing:.25em;font-size:15px;margin:0 0 14px}
+p{line-height:1.5;font-size:14px;margin:8px 0}
+input{background:#0b1118;color:#e6edf3;border:1px solid #1f2a37;border-radius:6px;padding:10px;font:inherit;font-size:16px;width:70%;box-sizing:border-box}
+button{background:#0b1118;color:#9fb3c8;border:1px solid #1f2a37;border-radius:6px;padding:10px 12px;font:inherit;font-size:14px}
+#m{min-height:20px;margin-top:10px;font-size:14px}
+#fin{display:none;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+#t{color:#e6edf3;font-size:clamp(20px,6vw,34px);line-height:1.5;letter-spacing:.05em;white-space:pre-line}
+</style></head><body>
+<div id="w"><h1>ВТОРАЯ ДВЕРЬ</h1>
+<p class="dim">Введи слово, которое ты получил.</p>
+<p><input id="k" placeholder="слово" autocomplete="off" autocapitalize="off"> <button id="b">ОК</button></p>
+<div id="m"></div></div>
+<div id="fin"><div id="t"></div></div>
+<script>
+const C="wfW6yy9PuENO6CGtxdbpwr90XQqZfb3uD6CDdNPYi0BlARs_ncuzGWW54FcJv3D-xrhziWikn0ksW5v7TSKShaEjOZqkvhlCyWlFyJYxp_yr7EwcjyoxUR9_r-NGyIE6RXAtrD6K-mgLN3W7WRPF3K3MLGYqIZWEoxq7xxQI_cF5jPPjRADNSXwOrdAdLTIoGYdqy5arMj5o60QqeECXlLLU9OTD-5juZ1QqYU-57eAxsjhDWGsnfDxjUTIFI-tLZALb48dN0TYu8YcYmgee1D0_r8S8sE_a-2OHjhCXx-piz0rRJPbZn879tFz4i91WmbyV0HemGnapYSZT0oP9EW7oRWKulalXi-p13vKX9uiLv_J9P3OVa7jXclV5Afg5pAWjaKD7t-rbhKn9cgyTMeIHQhUqwX09GltzBeLJ0LCVfhAYRr8";
+async function go(){
+  const m=document.getElementById("m"),pw=document.getElementById("k").value.toLowerCase().replace(/ё/g,"е").replace(/[^а-я]/g,"");
+  m.style.color="#6e7f92";m.textContent="…";
+  try{
+    if(!window.crypto||!crypto.subtle)throw new Error("nocrypto");
+    const raw=Uint8Array.from(atob(C.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-C.length%4)%4)),x=>x.charCodeAt(0));
+    const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+    const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:raw.slice(0,16),iterations:300000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+    const pt=new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(16,28)},key,raw.slice(28)));
+    document.getElementById("t").textContent=pt;document.getElementById("w").style.display="none";document.getElementById("fin").style.display="flex";
+  }catch(e){m.style.color="#f85149";m.textContent="Не то.";}
+}
+document.getElementById("b").onclick=go;
+document.getElementById("k").addEventListener("keydown",e=>{if(e.key==="Enter")go();});
+</script></body></html>
