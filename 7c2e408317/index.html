@@ -6,12 +6,19 @@ html,body{margin:0;background:#04060a;color:#e6edf3;font-family:ui-monospace,Men
 #f{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
 #t{font-size:clamp(18px,5.2vw,30px);line-height:1.55;letter-spacing:.04em;white-space:pre-line}
 small{display:block;margin-top:28px;color:#6e7f92;font-size:13px;letter-spacing:.02em}
-</style></head><body><div id="f"><div id="t">СИГНАЛ ВТОРОЙ.
-
-ТЫ НАШЁЛ ТО,
-ЧТО НЕ ПОКАЗЫВАЮТ.
-
-Твой код: NORD-8H3T
-Напиши его под этим видео.
-
-Этот код — ключ.<small>К тому, что снято под углом.</small></div></div></body></html>
+input{background:#0b1118;color:#e6edf3;border:1px solid #1f2a37;border-radius:6px;padding:12px;font:inherit;font-size:18px;width:min(78vw,300px);text-align:center;letter-spacing:.15em}
+button{margin-top:12px;background:#0b1118;color:#9fb3c8;border:1px solid #1f2a37;border-radius:6px;padding:10px 18px;font:inherit;font-size:15px}
+#m{min-height:20px;margin-top:10px;font-size:13px;color:#f85149}
+</style></head><body><div id="f"><div id="t"><div style="font-size:13px;letter-spacing:.25em;color:#6e7f92;margin-bottom:16px">СИГНАЛ ЗАКРЫТ</div><input id="p" autocomplete="off" autocapitalize="characters" placeholder="первый код"><br><button id="b">ОК</button><div id="m"></div></div></div>
+<script>
+const C="R75EW-4JA7Sd-NQCuX-tR0AQFka4-kbUecs7BK590oNgWUgHY20KMO0BPYOmR64nwgEUy9wxZo7-2V1GF28kpSTEbmqNjvfLMuul0VqUE4dekdWBi6p9WAWmQHOcG82qpHCVXi-5lNO-GkKqJrooJQ5OTjRlFNwNbAPChBZ2VE_4WEwJXnbbEm3EPXuUR-q9BmnUSIvaaTbywCP9QFxlfL8NVCmGwjiGuMZKbUX-se8hIJxMi9VX3Db3iwc2d063s-sGEx6o0coMiPogc47fmyp88JAnt8T3l5qlXrbaakmo4QNg6YxUHRh-6d4COs44f1LNWgy-KE-lKCGd3HWOrUfM__R4ALRwE2XfUY55iIjHxINKYXaQ75c2UhvmsK2a6Bau8dfYzBqmZNoxXgv8k9alK5TR1tgf57M4yPci";
+const b64=s=>Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-s.length%4)%4)),x=>x.charCodeAt(0));
+async function dec(pw){const raw=b64(C);const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:raw.slice(0,16),iterations:300000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
+return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(16,28)},key,raw.slice(28))));}
+const go=async()=>{const m=document.getElementById("m");m.textContent="…";
+try{const o=await dec(document.getElementById("p").value.toUpperCase().replace(/[^A-Z0-9]/g,""));
+const t=document.getElementById("t");t.textContent=o.t+"\n\n"+o.s;const s=document.createElement("small");s.textContent=o.small;t.appendChild(s);}
+catch(e){m.textContent="Не открылось."}};
+document.getElementById("b").onclick=go;document.getElementById("p").addEventListener("keydown",e=>{if(e.key==="Enter")go()});
+</script></body></html>
